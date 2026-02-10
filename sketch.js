@@ -45,6 +45,8 @@ function draw() {
 
   // 2) Update and draw the player on top of the world
   player.update(world.platforms);
+  // Check spikes after updating the player so collision uses current position.
+  world.checkSpikes(player);
   player.draw(world.theme.blob);
 
   // 3) HUD
